@@ -1,3 +1,5 @@
 # Thursday 29.11.2018
-- reading the article of William Stafford Noble on organisation (https://doi.org/10.1371/journal.pcbi.1000424)
-- reading article the data was used for (https://genome.cshlp.org/content/24/11/1797)
+- Reading the article of William Stafford Noble on organisation (https://doi.org/10.1371/journal.pcbi.1000424)
+- Reading article the data was used for (https://genome.cshlp.org/content/24/11/1797)
+- Preparing for the seminar presentation
+- Reading useful links about RNA-seq analysis (https://rnaseq.uoregon.edu/#library-prep-overview) and  (http://sfg.stanford.edu/quality.html)
