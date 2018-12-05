@@ -15,6 +15,8 @@
 # Wednesday 05.12.2018
 - We had a new meeting today to talk about our progress
 - After looking at the results we got from the FastQC program, we came to the conclusion that 
-  * Demultiplexing was not necessary, because they used Illumina TrueSeq kit. This kit incorporates an index that is sequenced as a separate read for each flow cell cluster, which may be used by the sequencing software to demultiplex reads before delivery to the end user (source, RNAseqlopedia:https://rnaseq.uoregon.edu/#table5.1)
+  * Demultiplexing was not necessary, because they used Illumina TrueSeq kit. This kit incorporates an index that is sequenced as a separate read for each flow cell cluster, which may be used by the sequencing software to demultiplex reads before delivery to the end user (source, https://rnaseq.uoregon.edu/#analysis-demultiplexing)
   * There was no significant amount of adapters in our data.
   * After studying the Per Base Sequence Quality graphs, we came to the conclusion that overall base quality of all the samples was very good. End of read quality with a median of phred score above 20 is considered to be good (source:). 
+
+<img src="https://raw.githubusercontent.com/vildeka/Mouse-organ-development/master/Quality_controll_P29.png" />
