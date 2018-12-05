@@ -23,6 +23,7 @@
 As seen from the pictures, there is only in the second biological replicate for E 15.5 sample you can see that inter-quartile range move into the red area, meaning a quality score below 20. Still, the median and mean quality (red and blue line respectively) stay within the orange area. Based on this we decided to not trim any of the reads also considering recent papers debating the impact of trimming RNAseq reads. The authors found that quality trimming of RNA-Seq reads results in skewed gene expression estimates for up to 10% of genes (Williams et al.2016)
 <img src="https://raw.githubusercontent.com/vildeka/Mouse-organ-development/master/Quality_controll_P29.png" />
 
+**Scources: 
 Ewing, B. and Green, P. (1998) ‘Base-calling of automated sequencer traces using phred. II. Error probabilities.’, Genome research. Cold Spring Harbor Laboratory Press, 8(3), pp. 186–94. doi: 10.1101/GR.8.3.186.
 
 Williams, C. R. et al. (2016) ‘Trimming of sequence reads alters RNA-Seq gene expression estimates’, BMC Bioinformatics. BioMed Central, 17(1), p. 103. doi: 10.1186/s12859-016-0956-2.
