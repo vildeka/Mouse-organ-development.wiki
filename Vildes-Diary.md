@@ -20,3 +20,4 @@
   * After studying the Per Base Sequence Quality graphs, we came to the conclusion that overall base quality of all the samples was very good. End of read quality with a median of phred score above 20 is considered to be good (source:). 
 
 <img src="https://raw.githubusercontent.com/vildeka/Mouse-organ-development/master/Quality_controll_P29.png" />
+<img src="https://raw.githubusercontent.com/vildeka/Mouse-organ-development/master/Quality%20controll%20E15.png" />
