@@ -12,7 +12,7 @@
 - The plan was written in more detail in the google doc, and contineously updated; https://docs.google.com/document/d/1ApCv7XCRPmc-aY-st0ezJGirbiAhBAcQxG0CMi3VzXc/edit?usp=sharing
 - We uploaded the files to Uppmax by use of wget command
 - path to files: <br>
-´´´ cd /proj/uppstore2018202/private/Mouse_organ_development/´´´
+´´´cd /proj/uppstore2018202/private/Mouse_organ_development/´´´
 
 # Wednesday 05.12.2018
 - We had a new meeting today to talk about our progress
@@ -44,4 +44,4 @@ Williams, C. R. et al. (2016) ‘Trimming of sequence reads alters RNA-Seq gene 
 **HTSeq**
 - I have downloaded the HTSeq files from this site: https://pypi.org/project/HTSeq/#files
 - I downloaded the GFF reference file for mouse genome from NCBI version 37.2
-- The file is located: cd /proj/uppstore2018202/private/Mouse_organ_development/
+- The file is located: cd /proj/uppstore2018202/private/Mouse_organ_development/HTSeq/
