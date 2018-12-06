@@ -11,7 +11,7 @@
     * Alignment to mouse reference with TopHat (reference: MGSCv37/mm9/NCBIv37)
 - The plan was written in more detail in the google doc, and contineously updated; https://docs.google.com/document/d/1ApCv7XCRPmc-aY-st0ezJGirbiAhBAcQxG0CMi3VzXc/edit?usp=sharing
 - We uploaded the files to Uppmax by use of wget command
-- path to files: cd /proj/private/Mouse_organ_development/
+- path to files: cd /proj/uppstore2018202/private/Mouse_organ_development/
 
 # Wednesday 05.12.2018
 - We had a new meeting today to talk about our progress
