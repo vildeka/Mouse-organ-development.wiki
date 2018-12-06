@@ -11,7 +11,8 @@
     * Alignment to mouse reference with TopHat (reference: MGSCv37/mm9/NCBIv37)
 - The plan was written in more detail in the google doc, and contineously updated; https://docs.google.com/document/d/1ApCv7XCRPmc-aY-st0ezJGirbiAhBAcQxG0CMi3VzXc/edit?usp=sharing
 - We uploaded the files to Uppmax by use of wget command
-- path to files: cd /proj/uppstore2018202/private/Mouse_organ_development/
+- path to files: <br>
+´´´ cd /proj/uppstore2018202/private/Mouse_organ_development/´´´´
 
 # Wednesday 05.12.2018
 - We had a new meeting today to talk about our progress
@@ -38,4 +39,9 @@ Williams, C. R. et al. (2016) ‘Trimming of sequence reads alters RNA-Seq gene 
   * Me: HTSeq for read counting
   * Kajetan: DESeq for differential expression 
 - Then we are only missing the last step of geneset enrichment
-- I think we have managed to do a lot in short time.
+- I think we have managed to do a lot in a short time.
+
+**HTSeq**
+- I have downloaded the HTSeq files from this site: https://pypi.org/project/HTSeq/#files
+- I downloaded the GFF reference file for mouse genome from NCBI version 37.2
+- The file is located: cd /proj/uppstore2018202/private/Mouse_organ_development/
