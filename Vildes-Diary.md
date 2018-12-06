@@ -9,8 +9,9 @@
 - We made a short term plan for what we need to accomplish before the end of this week;
     * Quality control (read trimming, adapter removal and demultiplexing)
     * Alignment to mouse reference with TopHat (reference: MGSCv37/mm9/NCBIv37)
-- The plan was written in more detail in the google doc; https://docs.google.com/document/d/1ApCv7XCRPmc-aY-st0ezJGirbiAhBAcQxG0CMi3VzXc/edit?usp=sharing
+- The plan was written in more detail in the google doc, and contineously updated; https://docs.google.com/document/d/1ApCv7XCRPmc-aY-st0ezJGirbiAhBAcQxG0CMi3VzXc/edit?usp=sharing
 - We uploaded the files to Uppmax by use of wget command
+- path to files: cd /proj/private/Mouse_organ_development/
 
 # Wednesday 05.12.2018
 - We had a new meeting today to talk about our progress
@@ -28,3 +29,13 @@ Ewing, B. and Green, P. (1998) ‘Base-calling of automated sequencer traces usi
 
 Williams, C. R. et al. (2016) ‘Trimming of sequence reads alters RNA-Seq gene expression estimates’, BMC Bioinformatics. BioMed Central, 17(1), p. 103. doi: 10.1186/s12859-016-0956-2.
 
+# Thursday 06.12.2018
+- We had a new meeting again today.
+- Fernando had received an answer from our supervisor Siddharta about the question of trimming the reads. He said we should trim the read from around base 67, for the replicates of sample 52.
+- We decided to split up the work.
+  * Fernando: QC mainly trimming the reads
+  * Sharmistaa: HISAT2 for mapping 
+  * Me: HTSeq for read counting
+  * Kajetan: DESeq for differential expression 
+- Then we are only missing the last step of geneset enrichment
+- I think we have managed to do a lot in short time.
