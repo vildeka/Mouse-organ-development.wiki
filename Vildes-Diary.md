@@ -86,4 +86,7 @@ __too_low_aQual 533733
 __not_aligned   1131205
 __alignment_not_unique  16825420
 ```
+- Because the poster needed to be finished by 9th of January we decided to not spend more time trying to solve the problem with HTSeq and instead move on by using the count data that was available from our supervisor. We still had to do the DESeq differential expression analysis and Gene enrichment analysis as well as visualization of the two. 
 
+# Wednesday 08.01.2019
+- Based on discussions in the group chat, I created a common PowerPoint document with a design suggestion. I used a colour pallet from a website with different colour pallet suggestions. 
