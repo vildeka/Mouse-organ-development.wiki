@@ -46,3 +46,19 @@ Williams, C. R. et al. (2016) ‘Trimming of sequence reads alters RNA-Seq gene 
 - I downloaded the GFF reference file for mouse genome from NCBI version 37.2
 - The file is located:<br>
 ``` cd /proj/uppstore2018202/private/Mouse_organ_development/HTSeq/```
+
+# Thursday 20.12.2018
+- I tried running the HTSeq count script today. To be able to do so I first had to convert the SAM files to BAM files by use of samtools 
+
+```module load  bioinfo-tools
+module load samtools
+samtools view -h ERR435952_2_aligned_reads.bam ERR435952_2_aligned_reads.sam```
+- To run the ount script I used the command:
+```python -m HTSeq.scripts.count ERR435952_2_aligned_reads.sam ./Mus_musculus/NCBI/build37.2/Annotation/Genes/genes.gtf```
+- However when running the script I get an error message saying that some of the lines has missing informtion in the annotation file. 
+- by removing the line that has missing values I could get the script to run until the next line with issing values came up. There was too many lines with missing vues for this to work. 
+- I downloaded another version of the mouse annotation genome. 
+
+runn htseq count:
+ python -m HTSeq.scripts.count ../bam_files/ERR435952_2_aligned_reads.sam Mus_musculus.GRCm38.94.gtf
+
