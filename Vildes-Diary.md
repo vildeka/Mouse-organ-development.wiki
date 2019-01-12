@@ -52,9 +52,12 @@ Williams, C. R. et al. (2016) ‘Trimming of sequence reads alters RNA-Seq gene 
 
 ```module load  bioinfo-tools<br> 
 module load samtools<br> 
-samtools view -h ERR435952_2_aligned_reads.bam ERR435952_2_aligned_reads.sam```
+samtools view -h ERR435952_2_aligned_reads.bam ERR435952_2_aligned_reads.sam
+```
+
 - To run the ount script I used the command:
-```python -m HTSeq.scripts.count ERR435952_2_aligned_reads.sam ./Mus_musculus/NCBI/build37.2/Annotation/Genes/genes.gtf```
+```python -m HTSeq.scripts.count ERR435952_2_aligned_reads.sam ./Mus_musculus/NCBI/build37.2/Annotation/Genes/genes.gtf
+```
 
 - However when running the script I get an error message saying that some of the lines has missing informtion in the annotation file. 
 - by removing the line that has missing values I could get the script to run until the next line with issing values came up. There was too many lines with missing vues for this to work. 
