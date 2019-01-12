@@ -66,7 +66,7 @@ python -m HTSeq.scripts.count ERR435952_2_aligned_reads.sam ./Mus_musculus/NCBI/
 
 # Sunday 06.01.2019
 - I downloaded another version of the mouse annotation genome. I got the same error for this too. I tried again with a third version, same problem. Finally, I downloaded a version that seemed to work.
-The files downloaded:
+The files downloaded:<br> 
 Mus_musculus_NCBI_build37.2.tar.gz <br> 
 Mus_musculus.GRCm38.94.gtf <br> 
 Mus_musculus.GRCm38.94.gff3 <br> 
