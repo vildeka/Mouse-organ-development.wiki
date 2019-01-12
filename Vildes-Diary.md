@@ -51,8 +51,8 @@ Williams, C. R. et al. (2016) ‘Trimming of sequence reads alters RNA-Seq gene 
 - I tried running the HTSeq count script today. To be able to do so I first had to convert the SAM files to BAM files by use of samtools 
 
 ```
-module load  bioinfo-tools<br> 
-module load samtools<br> 
+module load  bioinfo-tools
+module load samtools
 samtools view -h ERR435952_2_aligned_reads.bam ERR435952_2_aligned_reads.sam
 ```
 
@@ -61,10 +61,29 @@ samtools view -h ERR435952_2_aligned_reads.bam ERR435952_2_aligned_reads.sam
 python -m HTSeq.scripts.count ERR435952_2_aligned_reads.sam ./Mus_musculus/NCBI/build37.2/Annotation/Genes/genes.gtf
 ```
 
-- However when running the script I get an error message saying that some of the lines has missing informtion in the annotation file. 
-- by removing the line that has missing values I could get the script to run until the next line with issing values came up. There was too many lines with missing vues for this to work. 
-- I downloaded another version of the mouse annotation genome. 
+- However, when running the script I get an error message saying that some of the lines have missing information in the annotation file. 
+- by removing the line that has missing values I could get the script to run until the next line with missing values came up. There were too many lines with missing values for this to work. 
 
-runn htseq count:
- python -m HTSeq.scripts.count ../bam_files/ERR435952_2_aligned_reads.sam Mus_musculus.GRCm38.94.gtf
+# Sunday 06.01.2019
+- I downloaded another version of the mouse annotation genome. I got the same error for this too. I tried again with a third version, same problem. Finally, I downloaded a version that seemed to work.
+The files downloaded:
+Mus_musculus_NCBI_build37.2.tar.gz <br> 
+Mus_musculus.GRCm38.94.gtf <br> 
+Mus_musculus.GRCm38.94.gff3 <br> 
+GCA_000001635.8_GRCm38.p6_genomic.gff <br> 
+
+- However, it turns out the output was missing the count values saying that every gene had 0 counts. 
+Part of output:
+```
+ENSMUSG00000117336      0
+ENSMUSG00000117337      0
+ENSMUSG00000117338      0
+ENSMUSG00000117340      0
+ENSMUSG00000117341      0
+__no_feature    23956233
+__ambiguous     0
+__too_low_aQual 533733
+__not_aligned   1131205
+__alignment_not_unique  16825420
+```
 
